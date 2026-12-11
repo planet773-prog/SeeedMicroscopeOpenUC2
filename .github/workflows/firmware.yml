@@ -1,0 +1,42 @@
+name: Firmware bauen
+
+on:
+  push:
+    paths: ['firmware/**', '.github/workflows/firmware.yml']
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: firmware
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: PlatformIO installieren
+        run: pip install platformio esptool
+
+      - name: Firmware bauen
+        run: pio run --environment seeed_xiao_esp32s3
+
+      - name: Zu einer Datei zusammenfügen
+        run: |
+          B=.pio/build/seeed_xiao_esp32s3
+          python -m esptool --chip esp32s3 merge_bin -o openUC2-XIAO-deutsch-komplett.bin \
+            --flash_mode qio --flash_size 8MB \
+            0x0000 $B/bootloader.bin 0x8000 $B/partitions.bin \
+            0xe000 build/boot_app0.bin 0x10000 $B/firmware.bin
+          mkdir -p out
+          cp openUC2-XIAO-deutsch-komplett.bin out/
+          cp $B/firmware.bin out/firmware.bin
+
+      - name: Firmware hochladen
+        uses: actions/upload-artifact@v4
+        with:
+          name: Mikroskop-Firmware
+          path: firmware/out/

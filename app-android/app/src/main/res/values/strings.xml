@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">Mikroskop (openUC2)</string>
+    <string name="title_gallery">Galerie</string>
+    <string name="title_status">Kamerastatus</string>
+
+    <string name="ip_hint">IP-Adresse</string>
+    <string name="connect">Verbinden</string>
+    <string name="disconnect">Trennen</string>
+    <string name="status_idle">Nicht verbunden</string>
+    <string name="status_wifi_lost">WLAN getrennt – warte auf Verbindung …</string>
+    <string name="hint_wifi">Tipp: Zuerst im Handy mit dem WLAN des Mikroskops verbinden.</string>
+
+    <string name="snap">Foto</string>
+    <string name="record_start">Aufnahme</string>
+    <string name="record_stop">Aufnahme stoppen</string>
+    <string name="record_done">Aufnahme beendet: %1$d Bilder gespeichert</string>
+    <string name="gallery">Galerie</string>
+    <string name="status">Status</string>
+    <string name="share">Letztes Foto teilen</string>
+    <string name="start">Start</string>
+    <string name="stop">Stopp</string>
+
+    <string name="lamp_value">Licht: %1$d %%</string>
+    <string name="focus_value">Fokus: %1$d Schritte (loslassen zum Bewegen)</string>
+    <string name="resolution_value">Auflösung: %1$s</string>
+    <string name="ae_value">Belichtungskorrektur: %1$d</string>
+    <string name="timelapse_value">Zeitraffer-Intervall: %1$d s</string>
+
+    <string name="saved">Gespeichert: %1$s</string>
+    <string name="err_save">Foto konnte nicht gespeichert werden</string>
+    <string name="err_no_stream">Bitte zuerst verbinden – noch kein Bild empfangen.</string>
+    <string name="err_no_photo">Noch kein Foto aufgenommen.</string>
+    <string name="err_no_ip">Bitte eine IP-Adresse eingeben.</string>
+    <string name="err_command">Befehl „%1$s“ nicht angekommen</string>
+    <string name="err_status">Status konnte nicht geladen werden – mit dem Mikroskop verbunden?</string>
+    <string name="err_status_parse">Antwort des Mikroskops nicht lesbar</string>
+    <string name="err_no_viewer">Keine App zum Anzeigen von Bildern gefunden</string>
+    <string name="gallery_empty">Noch keine Bilder gespeichert.</string>
+</resources>
