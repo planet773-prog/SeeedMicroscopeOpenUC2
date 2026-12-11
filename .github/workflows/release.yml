@@ -3,7 +3,7 @@ name: Release
 # Neues Release: Versions-Tag pushen, z. B.  git tag v1.1.0 && git push origin v1.1.0
 on:
   push:
-    tags: ['v*']
+    tags: ['v[0-9]*']
 
 permissions:
   contents: write
