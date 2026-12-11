@@ -38,7 +38,7 @@ GitHub baut die APK bei jeder Änderung automatisch: Reiter **Actions** → „A
 
 ## Auf dem Handy installieren
 
-1. Kopiere `app-debug.apk` aufs Handy und öffne die Datei.
+1. Kopiere `SeeedMicroscopeConnect.apk` aufs Handy und öffne die Datei.
 2. Erlaube „Installation aus unbekannten Quellen“, wenn Android danach fragt.
 3. Verbinde das Handy mit dem WLAN des Mikroskops. Wenn Android fragt, ob du ohne Internet verbunden bleiben willst: **Ja**.
 4. Öffne die App. Die IP ist `192.168.4.1`. Dann auf **Verbinden** tippen.

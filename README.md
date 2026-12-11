@@ -17,7 +17,7 @@ GitHub baut beides automatisch, sobald sich etwas im jeweiligen Ordner ändert:
 2. Links den Workflow wählen: **App (APK) bauen** oder **Firmware bauen**.
 3. Den obersten Lauf mit dem grünen Haken öffnen.
 4. Unten unter **Artifacts** herunterladen:
-   - **SeeedMicroscopeConnect-APK** → enthält `app-debug.apk`. Die Datei aufs Handy kopieren und installieren.
+   - **SeeedMicroscopeConnect-APK** → enthält `SeeedMicroscopeConnect.apk`. Die Datei aufs Handy kopieren und installieren.
    - **Mikroskop-Firmware** → enthält `openUC2-XIAO-deutsch-komplett.bin`.
 
 Einen neuen Build startest du von Hand über **Actions → Workflow → Run workflow**.
