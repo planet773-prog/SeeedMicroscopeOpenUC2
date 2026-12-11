@@ -1,4 +1,4 @@
-# Mikroskop-App (openUC2) – deutsche, verbesserte Version
+# SeeedMicroscopeConnect – Android-App für das openUC2 XIAO-Mikroskop
 
 Grundlage ist die Espressoscope/Anglerfish-App von Matchboxscope (Stand August 2023), angepasst für das openUC2 XIAO-Mikroskop.
 
@@ -28,7 +28,7 @@ Grundlage ist die Espressoscope/Anglerfish-App von Matchboxscope (Stand August 2
 
 ## APK bauen – Variante A: GitHub
 
-GitHub baut die APK bei jeder Änderung automatisch: Reiter **Actions** → „App (APK) bauen“ → letzter Lauf → unten unter **Artifacts** „Mikroskop-App-APK“ herunterladen und entpacken.
+GitHub baut die APK bei jeder Änderung automatisch: Reiter **Actions** → „App (APK) bauen“ → letzter Lauf → unten unter **Artifacts** „SeeedMicroscopeConnect-APK“ herunterladen und entpacken.
 
 ## APK bauen – Variante B: Android Studio
 

@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Mikroskop (openUC2)</string>
+    <string name="app_name">SeeedMicroscopeConnect</string>
     <string name="title_gallery">Galerie</string>
     <string name="title_status">Kamerastatus</string>
 

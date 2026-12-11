@@ -5,7 +5,7 @@ Eigene, deutsche Fassung von Firmware und Android-App für das **openUC2 10x AI 
 | Ordner | Inhalt |
 |---|---|
 | [`firmware/`](firmware/) | Mikroskop-Firmware mit deutscher Weboberfläche (Basis: Matchboxscope, Branch `openUC2xSEEED`, Stand 13.11.2024) |
-| [`app-android/`](app-android/) | Android-App, deutsch, mit stabiler WLAN-Verbindung (Basis: Espressoscope/Anglerfish-App) |
+| [`app-android/`](app-android/) | Android-App **SeeedMicroscopeConnect**, deutsch, mit stabiler WLAN-Verbindung (Basis: Espressoscope/Anglerfish-App) |
 
 Details stehen jeweils in `LIESMICH.md` im Ordner.
 
@@ -17,7 +17,7 @@ GitHub baut beides automatisch, sobald sich etwas im jeweiligen Ordner ändert:
 2. Links den Workflow wählen: **App (APK) bauen** oder **Firmware bauen**.
 3. Den obersten Lauf mit dem grünen Haken öffnen.
 4. Unten unter **Artifacts** herunterladen:
-   - **Mikroskop-App-APK** → enthält `app-debug.apk`. Die Datei aufs Handy kopieren und installieren.
+   - **SeeedMicroscopeConnect-APK** → enthält `app-debug.apk`. Die Datei aufs Handy kopieren und installieren.
    - **Mikroskop-Firmware** → enthält `openUC2-XIAO-deutsch-komplett.bin`.
 
 Einen neuen Build startest du von Hand über **Actions → Workflow → Run workflow**.

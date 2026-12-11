@@ -13,5 +13,5 @@ dependencyResolutionManagement {
         maven { url 'https://jitpack.io' }
     }
 }
-rootProject.name = "ESPressoscope"
+rootProject.name = "SeeedMicroscopeConnect"
 include ':app'
